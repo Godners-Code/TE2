@@ -14,3 +14,7 @@ configs:
 ## [Inbound Summary](./Inbound-Summary.md)
 
 ## [Outbound Record](./Outbound.md)
+
+## [Inbound Charts Script](./function/inbound_charts/README.md)
+
+- [Open on GitHub](https://github.com/Godners-Code/TE2)
