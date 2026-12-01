@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD033 MD060 -->
 # T/E2 Adjust Inbound Summary
 
-> Update: 2026-11-11
+> Update: 2026-12-01
 
 - | [Home Page](./README.md) | [Inbound Records 2026](./Inbound-2026.md) | [Inbound Summary](./Inbound-Summary.md) | [Outbound Records](./Outbound.md) |
 
